@@ -1,0 +1,184 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  background-color: #edf4fc;
+}
+
+.container {
+  max-width: 400px;
+  background-color: white;
+  margin: 0 auto;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.container h2 {
+  text-align: center;
+}
+
+.expense-item {
+  border: 1px solid #d4d4d4;
+  border-radius: 5px;
+  padding: 8px 10px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.expense-item.positive {
+  border-right: 4px solid #28a745;
+}
+
+.expense-item.negative {
+  border-right: 4px solid #dc3545;
+}
+
+.expense-item.negative .amount {
+  color: #dc3545;
+}
+
+.expense-item.positive .amount {
+  color: #28a745;
+}
+
+.expense-form {
+  border: 1px solid #d4d4d4;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.expense-form h4 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.expense-form input {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}
+
+.expense-form button {
+  display: block;
+  width: 100%;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #8385f4;
+  color: white;
+}
+
+.balance-container {
+  padding: 10px;
+  background-color: #8385f4;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.currency-item {
+  padding: 10px;
+  background-color: #9899ec;
+  border-radius: 5px;
+  color: white;
+  width: 30%;
+  box-sizing: border-box;
+}
+
+.currency-item .title {
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.currency-item .amount {
+  text-align: center;
+}
+
+.amount.green{
+  color: #00ec4b;
+}
+
+.amount.red{
+  color: #dc3545;
+}
+
+.expense-item{
+  position: relative;
+}
+
+.btn-container{
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #ffffff92;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  border-radius: 5px;
+}
+
+.expense-item:hover .btn-container{
+  opacity: 1;
+}
+
+.delete-btn{
+  background-color: #dc3545;
+  border: none;
+  border-radius: 5px;
+  padding: 5px;
+  color: white;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.edit-btn{
+  background-color: #38dc35;
+  border: none;
+  border-radius: 5px;
+  padding: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.historysearchbar{
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}
+
+.historysearchbutton{
+  width: 70px;
+  height: 40px;
+  border-radius: 5px;
+  background-color: #8385f4;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.historysearchbutton:hover{
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+  background-color: rgb(255, 255, 255);
+  color: black;
+}
+
+.history-txt{
+  margin-bottom: 10px;
+  border: 1px solid #d4d4d4;
+  padding: 8px 10px;
+  border-radius: 5px;
+}
