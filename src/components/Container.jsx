@@ -8,7 +8,7 @@ const Container = () => {
     const [transactions, setTransactions] = useState([])
     const [editItem, setEditItem] = useState(null)
     const addExpense = async (title, amount) => {
-        await fetch("http://localhost:3000/addExpense", {
+        await fetch("https://expense-tracker-backend-zj0y.onrender.com/addExpense", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ title, amount })
@@ -21,12 +21,12 @@ const Container = () => {
         getAllExpense();
     }, [])
     const getAllExpense = async () => {
-        const response = await fetch("http://localhost:3000/getExpense");
+        const response = await fetch("https://expense-tracker-backend-zj0y.onrender.com/getExpense");
         const data = await response.json();
         setTransactions(data);
     }
     const deleteExpense = async (id) => {
-        await fetch("http://localhost:3000/deleteExpense", {
+        await fetch("https://expense-tracker-backend-zj0y.onrender.com/deleteExpense", {
             method: "DELETE",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ id })
@@ -36,7 +36,7 @@ const Container = () => {
     }
 
     const updateExpense = async (id, title, amount) => {
-        await fetch("http://localhost:3000/editExpense", {
+        await fetch("https://expense-tracker-backend-zj0y.onrender.com/editExpense", {
             method: "PUT",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ id, title, amount })
